@@ -1,0 +1,117 @@
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+  background: rgba(46, 47, 66, 0.4);
+  transition: opacity 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+.modal.modal--is-open {
+  opacity: 1;
+  pointer-events: all;
+  visibility: visible;
+}
+
+.modal .modal__container {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  width: 408px;
+  max-height: 582px;
+  background-color: var(--dairy-bg);
+  border-radius: 4px;
+  box-shadow:
+    0px 1px 1px 0px rgba(0, 0, 0, 0.14),
+    0px 1px 3px 0px rgba(0, 0, 0, 0.12),
+    0px 2px 1px 0px rgba(0, 0, 0, 0.2);
+}
+
+.modal .modal-header {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 24px;
+}
+
+.modal .modal__content {
+  flex-grow: 1;
+  overflow-y: auto;
+}
+
+.modal .modal-header__close-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 24px;
+  height: 24px;
+  border: 1px solid var(--navy-blue-modal-with-half-opacity-bg);
+  border-radius: 24px;
+  color: var(--navy-blue-color);
+  background-color: var(--cornflower-bg);
+  transition:
+    background-color 250ms cubic-bezier(0.4, 0, 0.2, 1),
+    border-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.modal .modal-header__close-btn svg {
+  fill: var(--navy-blue-color);
+  transition: fill 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.modal .modal-header__close-btn:hover,
+.modal .modal-header__close-btn:focus,
+.modal .modal-header__close-btn:active {
+  background-color: var(--ocean-color);
+  border-color: var(--ocean-color);
+}
+
+.modal .modal-header__close-btn:hover svg,
+.modal .modal-header__close-btn:focus svg,
+.modal .modal-header__close-btn:active svg {
+  fill: var(--white-color);
+}
+
+.modal .modal-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.modal .modal__title {
+  text-align: center;
+  margin-bottom: 16px;
+  font-weight: 500;
+  color: var(--navy-blue-color);
+}
+
+.modal .modal-form .modal-form__fieldgroup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.modal .modal-form .form-checkbox {
+  width: 100%;
+}
+
+.modal .modal-form .form-checkbox .field-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.modal .primary-btn {
+  width: 169px;
+  margin-top: 8px;
+}

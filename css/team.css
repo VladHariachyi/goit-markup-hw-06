@@ -1,0 +1,42 @@
+.team-section {
+  background-color: var(--cloud-bg);
+}
+
+.team-section .team-members {
+  display: flex;
+  gap: 24px;
+}
+
+.team-section .team-member {
+  width: 264px;
+  background-color: var(--white-color);
+  border-end-start-radius: 4px;
+  border-end-end-radius: 4px;
+  box-shadow:
+    0px 2px 1px 0px rgba(46, 47, 66, 0.08),
+    0px 1px 1px 0px rgba(46, 47, 66, 0.16),
+    0px 1px 6px 0px rgba(46, 47, 66, 0.08);
+}
+
+.team-section .team-member__info {
+  padding: 32px 16px;
+}
+
+.team-section .team-member .team-member__name {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  color: var(--navy-blue-color);
+  margin-bottom: 8px;
+}
+
+.team-section .team-member .team-member__role {
+  color: var(--slate-color);
+  margin-bottom: 8px;
+}
+
+.team-section .team-member .team-member__name,
+.team-section .team-member .team-member__role {
+  text-align: center;
+  letter-spacing: inherit;
+}
