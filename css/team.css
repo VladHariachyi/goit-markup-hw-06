@@ -1,10 +1,15 @@
+/* Mobile */
+
 .team-section {
   background-color: var(--cloud-bg);
 }
 
 .team-section .team-members {
   display: flex;
-  gap: 24px;
+  gap: 72px;
+  flex-wrap: wrap;
+  width: 264px;
+  margin: 0 auto;
 }
 
 .team-section .team-member {
@@ -39,4 +44,25 @@
 .team-section .team-member .team-member__role {
   text-align: center;
   letter-spacing: inherit;
+}
+
+/* Tablet */
+
+@media (min-width: 768px) {
+  .team-section .team-members {
+    gap: 24px;
+    width: calc((264px * 2) + 24px);
+  }
+
+  .team-section .team-member {
+    width: calc((100% - 24px)) / 2;
+  }
+}
+
+/* Desktop */
+
+@media (min-width: 1158px) {
+  .team-section .team-members {
+    width: 100%;
+  }
 }

@@ -1,41 +1,92 @@
+/* Mobile */
+
 .features-section .features-list {
   display: flex;
-  gap: 24px;
+  gap: 72px;
 }
 
 .features-section .feature {
-  width: calc((100% - 72px) / 4);
+  width: 100%;
 }
 
 .features-section .feature .feature__image-container {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  margin-bottom: 8px;
-  height: 112px;
-  width: 100%;
-  background-color: var(--cloud-bg);
-  border: 1px solid var(--light-slate-color);
-  border-radius: 4px;
-}
-
-.features-section .feature .feature__image-container svg {
-  fill: var(--navy-blue-color);
+  display: none;
 }
 
 .features-section .feature .feature__title {
-  font-weight: 500;
-  font-size: 20px;
-  line-height: 1.2;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.1;
+  letter-spacing: 0.02em;
   color: var(--navy-blue-color);
   margin-bottom: 8px;
 }
 
 .features-section .feature .feature__description {
   color: var(--slate-color);
+  font-weight: 500;
 }
 
 .features-section .feature .feature__title,
 .features-section .feature .feature__description {
   letter-spacing: inherit;
+}
+
+@media (max-width: 767px) {
+  .features-section .feature .feature__title {
+    text-align: center;
+  }
+
+  .features-section .features-list {
+    flex-direction: column;
+  }
+}
+
+/* Tablet */
+
+@media (min-width: 768px) {
+  .features-section .features-list {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+
+  .features-section .feature {
+    width: calc((100% - 24px) / 2);
+  }
+}
+
+/* Desktop */
+
+@media (min-width: 1158px) {
+  .features-section .feature {
+    width: calc((100% - 72px) / 4);
+  }
+
+  .features-section .feature .feature__image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 8px;
+    height: 112px;
+    width: 100%;
+    background-color: var(--cloud-bg);
+    border: 1px solid var(--light-slate-color);
+    border-radius: 4px;
+  }
+
+  .features-section .feature .feature__image-container svg {
+    fill: var(--navy-blue-color);
+  }
+
+  .features-section .feature .feature__title {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.2;
+  }
+
+  .features-section .feature .feature__description {
+    color: var(--slate-color);
+    font-weight: 400;
+  }
 }

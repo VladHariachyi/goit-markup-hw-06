@@ -1,3 +1,5 @@
+/* Mobile */
+
 .page-footer {
   padding: 100px 0;
   background-color: var(--navy-blue-color);
@@ -5,10 +7,8 @@
 
 .page-footer .container {
   display: flex;
-}
-
-.page-footer .brand {
-  width: 264px;
+  flex-wrap: wrap;
+  row-gap: 72px;
 }
 
 .page-footer .brand__logo {
@@ -20,11 +20,6 @@
 .page-footer .brand__description {
   color: var(--cloud-bg);
   letter-spacing: inherit;
-}
-
-.page-footer .social-media {
-  margin-left: 120px;
-  width: 208px;
 }
 
 .page-footer .social-media__title,
@@ -44,16 +39,12 @@
   background-color: var(--green-color);
 }
 
-.page-footer .subscribe {
-  margin-left: 83px;
-}
-
 .page-footer .subscribe .subscribe__form {
   display: flex;
 }
 
 .page-footer .subscribe .subscribe__form .form-field {
-  width: 264px;
+  width: 288px;
   background-color: var(--navy-blue-color);
   border-color: var(--white-color);
   color: var(--white-color);
@@ -71,7 +62,8 @@
 .page-footer .subscribe .subscribe__form .primary-btn {
   height: 40px;
   padding: 8px 24px;
-  margin-left: 24px;
+  width: 165px;
+  max-width: 165px;
 }
 
 .page-footer .subscribe .subscribe__form .form-field:hover,
@@ -84,4 +76,69 @@
 .page-footer .subscribe .subscribe__form .primary-btn:focus,
 .page-footer .subscribe .subscribe__form .primary-btn:active {
   background-color: var(--green-color);
+}
+
+@media (max-width: 767px) {
+  .page-footer .brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .page-footer .container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .page-footer .social-media__title,
+  .page-footer .subscribe__title {
+    text-align: center;
+  }
+
+  .page-footer .subscribe .subscribe__form {
+    flex-direction: column;
+    align-items: center;
+    row-gap: 16px;
+  }
+}
+
+/* Tablet */
+
+@media (min-width: 768px) {
+  .page-footer .container {
+    padding: 0 108px;
+  }
+
+  .page-footer .brand {
+    width: 264px;
+  }
+
+  .page-footer .social-media {
+    margin-left: 24px;
+    width: 208px;
+  }
+
+  .page-footer .subscribe .subscribe__form .primary-btn {
+    margin-left: 24px;
+  }
+
+  .page-footer .subscribe .subscribe__form .form-field {
+    width: 264px;
+  }
+}
+
+/* Desktop */
+
+@media (min-width: 1158px) {
+  .page-footer .container {
+    padding: 0;
+  }
+
+  .page-footer .social-media {
+    margin-left: 120px;
+  }
+
+  .page-footer .subscribe {
+    margin-left: 83px;
+  }
 }
