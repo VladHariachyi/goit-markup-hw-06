@@ -37,6 +37,7 @@ a {
   color: var(--slate-color);
   letter-spacing: inherit;
   transition: color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  font-style: normal;
 }
 
 a:hover,
@@ -288,7 +289,7 @@ textarea.form-field {
   gap: 24px;
 }
 
-.social-networks .social-network__link {
+.social-networks .social-networks__link {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -299,12 +300,60 @@ textarea.form-field {
   transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.social-networks .social-network__link:hover,
-.social-networks .social-network__link:focus,
-.social-networks .social-network__link:active {
+.social-networks .social-networks__link:hover,
+.social-networks .social-networks__link:focus,
+.social-networks .social-networks__link:active {
   background-color: var(--ocean-color);
 }
 
-.social-networks .social-network__img {
+.social-networks .social-networks__img {
   fill: var(--cloud-bg);
+}
+
+.modal .modal-header,
+.mobile-menu .mobile-menu-header {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 24px;
+}
+
+.modal .modal-header__close-btn,
+.mobile-menu .mobile-menu-header__close-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 24px;
+  height: 24px;
+  border: 1px solid var(--navy-blue-modal-with-half-opacity-bg);
+  border-radius: 24px;
+  color: var(--navy-blue-color);
+  background-color: var(--cornflower-bg);
+  transition:
+    background-color 250ms cubic-bezier(0.4, 0, 0.2, 1),
+    border-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.modal .modal-header__close-btn svg,
+.mobile-menu .mobile-menu-header__close-btn svg {
+  fill: var(--navy-blue-color);
+  transition: fill 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.modal .modal-header__close-btn:hover,
+.modal .modal-header__close-btn:focus,
+.modal .modal-header__close-btn:active,
+.mobile-menu .mobile-menu-header__close-btn:hover,
+.mobile-menu .mobile-menu-header__close-btn:focus,
+.mobile-menu .mobile-menu-header__close-btn:active {
+  background-color: var(--ocean-color);
+  border-color: var(--ocean-color);
+}
+
+.modal .modal-header__close-btn:hover svg,
+.modal .modal-header__close-btn:focus svg,
+.modal .modal-header__close-btn:active svg,
+.mobile-menu .mobile-menu-header__close-btn:focus svg,
+.mobile-menu .mobile-menu-header__close-btn:hover svg,
+.mobile-menu .mobile-menu-header__close-btn:active svg {
+  fill: var(--white-color);
 }
