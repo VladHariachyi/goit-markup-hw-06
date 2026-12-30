@@ -3,7 +3,7 @@
 .hero-section {
   background-image:
     linear-gradient(to bottom, rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
-    url("../images/backgrounds/hero-bg.png");
+    url("../images/backgrounds/mobile-hero-bg@1x.png");
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
@@ -18,6 +18,14 @@
 
 .hero-section .primary-btn {
   display: block;
+}
+
+@media (min-resolution: 2x) {
+  .hero-section {
+    background-image:
+      linear-gradient(to bottom, rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
+      url("../images/backgrounds/mobile-hero-bg@2x.png");
+  }
 }
 
 @media (max-width: 767px) {
@@ -39,6 +47,9 @@
 @media (min-width: 768px) {
   .hero-section {
     padding: 112px 0;
+    background-image:
+      linear-gradient(to bottom, rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
+      url("../images/backgrounds/tablet-hero-bg@1x.png");
   }
 
   .hero-section .page-title {
@@ -47,14 +58,33 @@
   }
 }
 
+@media (min-width: 768px) and (min-resolution: 2x) {
+  .hero-section {
+    background-image:
+      linear-gradient(to bottom, rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
+      url("../images/backgrounds/tablet-hero-bg@2x.png");
+  }
+}
+
 /* Desktop  */
 
 @media (min-width: 1158px) {
   .hero-section {
     padding: 188px 0;
+    background-image:
+      linear-gradient(to bottom, rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
+      url("../images/backgrounds/desktop-hero-bg@1x.png");
   }
 
   .hero-section .page-title {
     margin-bottom: 48px;
+  }
+}
+
+@media (min-width: 1158px) and (min-resolution: 2x) {
+  .hero-section {
+    background-image:
+      linear-gradient(to bottom, rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
+      url("../images/backgrounds/desktop-hero-bg@2x.png");
   }
 }
